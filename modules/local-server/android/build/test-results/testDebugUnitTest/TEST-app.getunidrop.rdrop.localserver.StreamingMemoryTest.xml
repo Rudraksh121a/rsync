@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.getunidrop.rdrop.localserver.StreamingMemoryTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-03T08:40:44.931Z" hostname="rudraksh-PC" time="0.125">
+  <properties/>
+  <testcase name="streams250MbPayloadWithinBoundedHeap(Path)" classname="app.getunidrop.rdrop.localserver.StreamingMemoryTest" time="0.124"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

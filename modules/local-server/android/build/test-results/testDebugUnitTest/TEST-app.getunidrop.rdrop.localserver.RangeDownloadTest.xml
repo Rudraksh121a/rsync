@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.getunidrop.rdrop.localserver.RangeDownloadTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-03T08:40:44.787Z" hostname="rudraksh-PC" time="0.027">
+  <properties/>
+  <testcase name="handlesFullMiddleSuffixAndInvalidRanges(Path)" classname="app.getunidrop.rdrop.localserver.RangeDownloadTest" time="0.012"/>
+  <testcase name="inlinePreviewAndContinuationRangesDoNotEmitRepeatedTransferEvents(Path)" classname="app.getunidrop.rdrop.localserver.RangeDownloadTest" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

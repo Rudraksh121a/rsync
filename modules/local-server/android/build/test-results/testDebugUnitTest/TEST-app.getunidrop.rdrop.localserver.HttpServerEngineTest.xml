@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.getunidrop.rdrop.localserver.HttpServerEngineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-03T08:40:44.737Z" hostname="rudraksh-PC" time="0.046">
+  <properties/>
+  <testcase name="servesInfoFilesRangeDownloadTextAndStreamingUpload(Path)" classname="app.getunidrop.rdrop.localserver.HttpServerEngineTest" time="0.031"/>
+  <testcase name="clearsSessionContentAndRotatesSessionIdOnStopAndRestart(Path)" classname="app.getunidrop.rdrop.localserver.HttpServerEngineTest" time="0.008"/>
+  <testcase name="prioritizesWifiAndHotspotOverWifiDirectAndNormalizesOriginPort()" classname="app.getunidrop.rdrop.localserver.HttpServerEngineTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

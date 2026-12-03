@@ -1,0 +1,9 @@
+app.getunidrop.rdrop.localserver.local-server-pngs-0 /home/rudraksh/rsync/modules/local-server/android/build/generated/res/pngs/debug
+app.getunidrop.rdrop.localserver.local-server-updated_navigation_xml-1 /home/rudraksh/rsync/modules/local-server/android/build/generated/updated_navigation_xml/debug
+app.getunidrop.rdrop.localserver.local-server-mergeDebugResources-2 /home/rudraksh/rsync/modules/local-server/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+app.getunidrop.rdrop.localserver.local-server-mergeDebugResources-3 /home/rudraksh/rsync/modules/local-server/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+app.getunidrop.rdrop.localserver.local-server-debug-4 /home/rudraksh/rsync/modules/local-server/android/build/intermediates/merged_res/debug/mergeDebugResources
+app.getunidrop.rdrop.localserver.local-server-debug-5 /home/rudraksh/rsync/modules/local-server/android/build/intermediates/packaged_res/debug/packageDebugResources
+app.getunidrop.rdrop.localserver.local-server-debug-6 /home/rudraksh/rsync/modules/local-server/android/src/debug/res
+app.getunidrop.rdrop.localserver.local-server-main-7 /home/rudraksh/rsync/modules/local-server/android/src/main/res
+gradleHome-0 /home/rudraksh/.gradle

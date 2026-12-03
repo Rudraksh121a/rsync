@@ -1,0 +1,4 @@
+R_DEF: Internal format may change without notice
+local
+string rdrop_local_server_name
+xml rdrop_file_paths

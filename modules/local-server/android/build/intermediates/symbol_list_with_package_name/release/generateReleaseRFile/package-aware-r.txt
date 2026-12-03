@@ -1,0 +1,2 @@
+app.getunidrop.rdrop.localserver
+string rdrop_local_server_name

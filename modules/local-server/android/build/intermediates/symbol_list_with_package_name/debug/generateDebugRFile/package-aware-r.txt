@@ -1,0 +1,3 @@
+app.getunidrop.rdrop.localserver
+string rdrop_local_server_name
+xml rdrop_file_paths

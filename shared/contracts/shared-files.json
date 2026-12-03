@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": "file-1",
+      "name": "vacation-photo.jpg",
+      "size": 2457600,
+      "mimeType": "image/jpeg",
+      "addedAt": 1732950000000
+    }
+  ]
+}
